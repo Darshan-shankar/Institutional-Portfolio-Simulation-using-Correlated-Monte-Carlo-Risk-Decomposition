@@ -29,10 +29,7 @@ quant-monte-carlo/
 pip install -r requirements.txt
 
 # CLI -- correlated simulation
-python main.py --tickers AAPL MSFT GOOG --simulations 10000
-
-# CLI -- regime-switching simulation
-python main.py --tickers AAPL MSFT GOOG AMZN --regime
+python main.py 
 
 # Interactive dashboard
 python -m streamlit run dashboard/app.py
